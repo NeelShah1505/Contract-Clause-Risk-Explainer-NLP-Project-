@@ -1,0 +1,263 @@
+ {
+  "Obligations / Performance": {
+    "verbs": [
+      "shall", "must", "agree", "undertake", "commit", "bind", "ensure", 
+      "perform", "provide", "execute", "pledge", "covenant", "guarantee", 
+      "comply", "adhere", "fulfill", "satisfy", "procure", "effectuate"
+    ],
+    "phrases": [
+      "required to", "obligated to", "responsible for", "duty to", "best efforts", 
+      "commercially reasonable efforts", "in accordance with", "time is of the essence", 
+      "strict performance", "faithful performance", "due diligence", "standard of care", 
+      "good and workmanlike manner", "industry standards", "professional manner"
+    ]
+  },
+  "Liability / Limitation": {
+    "verbs": [
+      "cap", "limit", "exclude", "arise", "exceed", "disclaim", "waive", 
+      "release", "discharge", "mitigate", "attribute"
+    ],
+    "phrases": [
+      "consequential damages", "indirect damages", "aggregate liability", 
+      "strict liability", "loss of profits", "cap on liability", "punitive damages", 
+      "special damages", "no event shall", "incidental damages", "exemplary damages", 
+      "loss of goodwill", "loss of data", "willful misconduct", "gross negligence", 
+      "sole remedy", "exclusive remedy", "maximum extent permitted by law"
+    ]
+  },
+  "Indemnification": {
+    "verbs": [
+      "indemnify", "defend", "hold harmless", "compensate", "reimburse", 
+      "absolve", "exonerate", "make whole"
+    ],
+    "phrases": [
+      "third-party claim", "out-of-pocket", "legal fees", "duty to defend", 
+      "against any and all", "losses, damages, and expenses", "indemnified party", 
+      "indemnifying party", "attorneys' fees", "settlement costs", "court costs", 
+      "infringement claim", "personal injury", "property damage", "death or injury"
+    ]
+  },
+  "Warranties & Representations": {
+    "verbs": [
+      "warrant", "represent", "guarantee", "assure", "promise", "certify", 
+      "affirm", "attest", "verify"
+    ],
+    "phrases": [
+      "represents and warrants", "as-is", "implied warranty", "merchantability", 
+      "fitness for a particular purpose", "free from defects", "non-infringement", 
+      "good title", "full power and authority", "no conflict", "valid and binding", 
+      "material compliance", "knowledge of", "best of knowledge"
+    ]
+  },
+  "Financial Terms & Payment": {
+    "verbs": [
+      "pay", "invoice", "bill", "remit", "charge", "accrue", "deduct", 
+      "withhold", "reimburse", "offset", "audit"
+    ],
+    "phrases": [
+      "net 30", "due date", "late fee", "interest rate", "gross revenue", 
+      "tax excluded", "payment terms", "payable upon", "milestone payment", 
+      "out of pocket expenses", "currency", "exchange rate", "set-off", 
+      "disputed amount", "wire transfer", "automated clearing house", "ACH", 
+      "prorated", "recurring fee", "retainer"
+    ]
+  },
+  "Authority & Discretion": {
+    "verbs": [
+      "reserve", "dictate", "decide", "approve", "reject", "modify", 
+      "override", "veto", "determine"
+    ],
+    "phrases": [
+      "sole discretion", "absolute discretion", "prior written consent", 
+      "right to modify", "unilateral right", "final decision", "at its option", 
+      "without cause", "without penalty", "not to be unreasonably withheld", 
+      "deemed approved", "constructive approval"
+    ]
+  },
+  "Confidentiality & NDA": {
+    "verbs": [
+      "disclose", "protect", "safeguard", "retain", "conceal", "restrict", 
+      "mark", "label", "destroy"
+    ],
+    "phrases": [
+      "confidential information", "trade secret", "non-public", "strictly confidential", 
+      "recipient party", "disclosing party", "need to know basis", "injunctive relief", 
+      "return or destroy", "proprietary information", "know-how", "source code", 
+      "customer lists", "pricing data", "compelled disclosure", "subpoena"
+    ]
+  },
+  "Term & Duration": {
+    "verbs": [
+      "commence", "begin", "expire", "renew", "extend", "survive", 
+      "lapse", "continue"
+    ],
+    "phrases": [
+      "effective date", "initial term", "renewal term", "in perpetuity", 
+      "auto-renew", "successive periods", "term of this agreement", "anniversary", 
+      "calendar days", "business days", "duration of", "force and effect"
+    ]
+  },
+  "Termination": {
+    "verbs": [
+      "terminate", "cancel", "cease", "suspend", "cure", "withdraw", 
+      "rescind", "abate", "discontinue"
+    ],
+    "phrases": [
+      "material breach", "without cause", "for cause", "cure period", 
+      "written notice of termination", "immediate effect", "termination for convenience", 
+      "insolvency", "bankruptcy", "winding up", "assignment for benefit of creditors", 
+      "change of control", "termination fee"
+    ]
+  },
+  "Governing Law & Jurisdiction": {
+    "verbs": [
+      "govern", "construe", "interpret", "submit", "adjudicate", "consent"
+    ],
+    "phrases": [
+      "exclusive jurisdiction", "choice of law", "venue shall be", "state of", 
+      "courts located in", "laws of", "conflict of law principles", "sovereign immunity", 
+      "forum non conveniens", "united nations convention", "CISG"
+    ]
+  },
+  "Dispute Resolution & Arbitration": {
+    "verbs": [
+      "arbitrate", "mediate", "litigate", "resolve", "settle", "negotiate"
+    ],
+    "phrases": [
+      "binding arbitration", "amicable resolution", "class action waiver", 
+      "jury trial waiver", "rules of arbitration", "american arbitration association", 
+      "jams", "equitable relief", "specific performance", "good faith negotiation", 
+      "escalation procedure", "award shall be final"
+    ]
+  },
+  "Intellectual Property (IP)": {
+    "verbs": [
+      "own", "assign", "create", "invent", "infringe", "register", 
+      "patent", "copyright", "trademark"
+    ],
+    "phrases": [
+      "intellectual property rights", "prior inventions", "derivative works", 
+      "moral rights", "work made for hire", "patents, trademarks, and copyrights", 
+      "sole and exclusive owner", "background IP", "foreground IP", "joint ownership", 
+      "look and feel", "domain names", "mask works", "open source software"
+    ]
+  },
+  "Licensing & Usage": {
+    "verbs": [
+      "license", "grant", "sublicense", "revoke", "distribute", "display", 
+      "copy", "modify", "adapt"
+    ],
+    "phrases": [
+      "non-exclusive", "worldwide", "royalty-free", "fully paid-up", 
+      "limited license", "right to use", "perpetual license", "sublicensable", 
+      "revocable", "transferable", "source code license", "end user", "EULA", 
+      "seat license", "enterprise license"
+    ]
+  },
+  "Data Privacy & Security": {
+    "verbs": [
+      "process", "collect", "store", "encrypt", "delete", "anonymize", 
+      "pseudonymize", "transfer", "breach"
+    ],
+    "phrases": [
+      "personal data", "personally identifiable information", "PII", "GDPR", 
+      "CCPA", "data breach", "unauthorized access", "technical and organizational measures", 
+      "data controller", "data processor", "standard contractual clauses", "SCC", 
+      "privacy shield", "sensitive data", "right to be forgotten"
+    ]
+  },
+  "Employment & Labor": {
+    "verbs": [
+      "employ", "hire", "report", "resign", "dismiss", "compensate", 
+      "deduct", "train"
+    ],
+    "phrases": [
+      "at-will", "severance pay", "base salary", "working hours", 
+      "duties and responsibilities", "independent contractor", "benefits package", 
+      "probationary period", "wrongful termination", "discrimination", "harassment", 
+      "fair labor standards act", "FLSA", "exempt employee"
+    ]
+  },
+  "Non-Compete & Restrictive Covenants": {
+    "verbs": [
+      "compete", "solicit", "poach", "circumvent", "induce", "divert"
+    ],
+    "phrases": [
+      "restrictive period", "restricted territory", "non-solicitation", 
+      "directly or indirectly", "competing business", "during the term and for", 
+      "entice away", "customer non-solicit", "employee non-solicit", 
+      "garden leave", "reasonable restriction"
+    ]
+  },
+  "Service Level (SLA)": {
+    "verbs": [
+      "maintain", "restore", "guarantee", "monitor", "credit", "fail"
+    ],
+    "phrases": [
+      "uptime", "scheduled downtime", "service credit", "response time", 
+      "resolution time", "availability", "severity level", "support hours", 
+      "maintenance window", "chronic failure", "latency", "throughput", "99.9%"
+    ]
+  },
+  "Force Majeure": {
+    "verbs": [
+      "delay", "prevent", "excuse", "hinder", "mitigate"
+    ],
+    "phrases": [
+      "act of god", "natural disaster", "beyond reasonable control", "strike", 
+      "pandemic", "unforeseen circumstances", "war, terrorism, or riot", 
+      "government action", "fire, flood, earthquake", "embargo", "civil unrest"
+    ]
+  },
+  "Assignment & Delegation": {
+    "verbs": [
+      "assign", "transfer", "delegate", "subcontract", "novate"
+    ],
+    "phrases": [
+      "without prior consent", "change of control", "successors and assigns", 
+      "permitted assigns", "by operation of law", "void and of no effect", 
+      "merger or acquisition", "asset sale", "affiliate"
+    ]
+  },
+  "Audit & Inspection": {
+    "verbs": [
+      "audit", "inspect", "examine", "review", "verify", "retain"
+    ],
+    "phrases": [
+      "during normal business hours", "upon reasonable notice", "audit rights", 
+      "financial records", "books and records", "at its own expense", "underpayment", 
+      "overpayment", "document retention", "access to premises"
+    ]
+  },
+  "Severability & Boilerplate": {
+    "verbs": [
+      "sever", "enforce", "invalidate", "supersede", "amend", "interpret"
+    ],
+    "phrases": [
+      "invalid or unenforceable", "remaining provisions", "full force and effect", 
+      "entire agreement", "prior understandings", "written instrument", "counterparts", 
+      "electronic signature", "headings are for convenience", "no waiver", 
+      "integration clause"
+    ]
+  },
+  "Notices": {
+    "verbs": [
+      "notify", "deliver", "mail", "address", "send"
+    ],
+    "phrases": [
+      "in writing", "certified mail", "return receipt requested", "deemed delivered", 
+      "notice address", "personal delivery", "facsimile or email", "courier service", 
+      "overnight delivery", "receipt acknowledged"
+    ]
+  },
+  "Insurance Requirements": {
+    "verbs": [
+      "maintain", "procure", "insure", "endorse", "name"
+    ],
+    "phrases": [
+      "general liability insurance", "workers compensation", "additional insured", 
+      "policy limits", "certificates of insurance", "umbrella liability", 
+      "errors and omissions", "cyber liability", "subrogation", "waiver of subrogation"
+    ]
+  }
+}
