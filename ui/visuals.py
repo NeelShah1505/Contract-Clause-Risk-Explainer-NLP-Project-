@@ -44,7 +44,7 @@ def risk_gauge(risk_level, risk_score):
     """, unsafe_allow_html=True)
 
 
-def progress_bar(score, max_score=30):
+def progress_bar(score, max_score=60):
     """Animated horizontal progress bar."""
     pct = min(100, (score / max_score) * 100)
 

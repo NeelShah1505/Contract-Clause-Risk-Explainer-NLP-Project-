@@ -9,6 +9,6 @@ WEIGHTS = {
 
 RISK_THRESHOLDS = {
     "Low": 0,
-    "Medium": 4,
-    "High": 8
+    "Medium": 15,
+    "High": 30
 }

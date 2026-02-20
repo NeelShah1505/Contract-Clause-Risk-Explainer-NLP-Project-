@@ -226,7 +226,7 @@ if analyze and clause_text.strip():
     )
 
     risk_gauge(risk_level, risk_score)
-    progress_bar(risk_score, 30)
+    progress_bar(risk_score, 60)
 
     # Confidence = how sure we are about the classification
     # Based on: keyword match strength + number of features triggered

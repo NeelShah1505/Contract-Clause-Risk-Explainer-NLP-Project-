@@ -225,9 +225,9 @@ A **deterministic scoring engine** that converts features into a numeric risk sc
 **Thresholds:**
 | Score Range | Risk Level |
 |---|---|
-| 0 – 3 | 🟢 Low |
-| 4 – 7 | 🟠 Medium |
-| 8+ | 🔴 High |
+| 0 – 14 | 🟢 Low |
+| 15 – 29 | 🟠 Medium |
+| 30+ | 🔴 High |
 
 ### 5. Classification Confidence Calculation
 
@@ -487,9 +487,9 @@ WEIGHTS = {
 }
 
 RISK_THRESHOLDS = {
-    "Low": 0,      # Score 0-3
-    "Medium": 4,    # Score 4-7
-    "High": 8,      # Score 8+
+    "Low": 0,      # Score 0-14
+    "Medium": 15,   # Score 15-29
+    "High": 30,     # Score 30+
 }
 ```
 
